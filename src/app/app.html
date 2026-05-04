@@ -1,0 +1,15 @@
+<div class="d-flex justify-content-center align-items-center vh-100">
+  <div class="text-center p-5 m-3 shadow-lg rounded bg-light">
+    <h1 class="display-4 mb-4">Bonjour les apprenants de DBE P6</h1>
+    <p class="lead">Bienvenue dans votre formation</p>
+
+    <button class="btn btn-primary btn-lg mt-3" (click)="incrementer()">
+      Click ({{ compteur }})
+    </button>
+
+    <!-- Afficher le compteur -->
+    <div class="mt-4 p-3 bg-info text-white rounded">
+      <h2>Nombre d'increment : {{ compteur }}</h2>
+    </div>
+  </div>
+</div>
